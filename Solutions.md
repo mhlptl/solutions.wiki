@@ -1,5 +1,3 @@
-# Solutions
-
-## LeetCode
+# LeetCode
 
 [[Top Interview Questions | Top Interview Questions]]
