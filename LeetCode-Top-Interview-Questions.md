@@ -53,7 +53,11 @@
 | :--- | :---: |
 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/GenerateParentheses.java)|
 | [46. Permutations](https://leetcode.com/problems/permutations/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/Permutations.java)|
+| [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/RotateImage.java)|
+| [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/GroupAnagrams.java)|
 | [78. Subsets](https://leetcode.com/problems/subsets/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/Subsets.java)|
 | [94. Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/BinaryTreeInorderTraversal.java)|
+| [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/KthLargestElementInAnArray.java)|
 | [230. Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/KthSmallestElementInABST.java)|
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/ProductOfArrayExceptSelf.java)|
 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | [Solution](https://github.com/mhlptl/solutions/blob/master/solutions/TopKFrequentElements.java)|
